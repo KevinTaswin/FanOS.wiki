@@ -1,19 +1,18 @@
 ### Diaktifkan
 1. `Intel MID Platform support`
 2. `Intel Low Power Subsystem Support`
-
 ### Dinonaktifkan
 1. `/dev/cpu/*/msr - Model-specific register support`
 2. `/dev/cpu/*/cpuid - CPU information support`
 3. `Enable 5-1evel page tables support`
 4. `Memory Protection Keys`
-
 ### Diubah
 1. `Processor family`
+
    - `Core 2/newer Xeon`
 2. `Maximum number of CPUs`
-   - `12`
 
+   - `12`
 ### Aktif Bawaan
 1. `Symmetric multi—processing support`
 2. `Enable MPS table`
