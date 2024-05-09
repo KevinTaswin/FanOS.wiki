@@ -18,7 +18,7 @@
 1. `Symmetric multi—processing support`
 2. `Enable MPS table`
 3. `Support for extended (non—PC) x86 platforms`
-4. `Single—depth WCHAN output (NEW)`
+4. `Single—depth WCHAN output`
 5. `Linux guest support`
 6. `Cluster scheduler support`
 7. `Multi—core scheduler support`
