@@ -12,3 +12,6 @@
 6. `Enable loadable module support`
 7. `Executable file formats`
 8. `Memory management options`
+9. `Security options`
+10. `Cryptographic API`
+11. `Library routines`
