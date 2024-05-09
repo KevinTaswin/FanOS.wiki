@@ -10,3 +10,4 @@
 4. `Binary Emulations`
 5. `General architecture—dependent options`
 6. `Enable loadable module support`
+7. `Executable file formats`
