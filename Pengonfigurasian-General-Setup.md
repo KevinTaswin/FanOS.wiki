@@ -45,7 +45,7 @@
 5. `CPU kernel log buffer size contribution (13 => 8 KB, 17 => 128KB)`
 
    - `15`
-### Tidak Diubah
+### Aktif Bawaan
 1. `Namespaces support`
 2. `Preserve cpio archive mtimes in initramfs`
 3. `Compiler optimization level (Optimize for performance (-02))`
