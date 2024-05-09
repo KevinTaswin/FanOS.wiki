@@ -1,4 +1,4 @@
-### Nonaktifkan Ini
+### Dinonaktifkan
 1. `Compile the kernel with warnings as errors`
 2. `Automatically append version information to the version string (NEW)`
 3. `System V IPC`
@@ -24,7 +24,7 @@
     - `Support initial ramdisk/ramfs compressed using XZ (NEW)`
     - `Support initial ramdisk/ramfs compressed using LZO (NEW)`
     - `Support initial ramdisk/ramfs compressed using LZ4 (NEW)`
-### Ubah Ini
+### Diubah
 1. `Kernel compression mode (Gzip)`
 
    - `ZSTD`
