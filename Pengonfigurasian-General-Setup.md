@@ -1,9 +1,9 @@
 ### Dinonaktifkan
 1. `Compile the kernel with warnings as errors`
-2. `Automatically append version information to the version string (NEW)`
+2. `Automatically append version information to the version string`
 3. `System V IPC`
 4. `POSIX Message Queues`
-5. `Enable iteu syscalls (NEW)`
+5. `Enable iteu syscalls`
 6. `Auditing support`
 7. `Timers subsystem`
 
@@ -18,12 +18,12 @@
 11. `Control Group support`
 12. `Initial RAM filesysten and RAM disk (initramfs/initrd) support`
 
-    - `Support initial ramdisk/ramfs compressed using gzip (NEW)`
-    - `Support initial ramdisk/ramfs compressed using bzip2 (NEW)`
-    - `Support initial ramdisk/ramfs compressed using LZMA (NEW)`
-    - `Support initial ramdisk/ramfs compressed using XZ (NEW)`
-    - `Support initial ramdisk/ramfs compressed using LZO (NEW)`
-    - `Support initial ramdisk/ramfs compressed using LZ4 (NEW)`
+    - `Support initial ramdisk/ramfs compressed using gzip`
+    - `Support initial ramdisk/ramfs compressed using bzip2`
+    - `Support initial ramdisk/ramfs compressed using LZMA`
+    - `Support initial ramdisk/ramfs compressed using XZ`
+    - `Support initial ramdisk/ramfs compressed using LZO`
+    - `Support initial ramdisk/ramfs compressed using LZ4`
 13. `Kexec and crash features`
     - `Enable kexec system call`
     - `kernel crash dumps`
@@ -47,6 +47,6 @@
    - `15`
 ### Tidak Diubah
 1. `Namespaces support`
-2. `Preserve cpio archive mtimes in initramfs (NEW)`
+2. `Preserve cpio archive mtimes in initramfs`
 3. `Compiler optimization level (Optimize for performance (-02))`
 4. `Profiling support`
