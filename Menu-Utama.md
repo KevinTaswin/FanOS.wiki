@@ -1,6 +1,6 @@
 ### Dinonaktifkan
 1. `Virtualization`
-
+2. `Networking support`
 ### Diubah
 
 ### Aktif Bawaan
@@ -11,3 +11,4 @@
 5. `General architecture—dependent options`
 6. `Enable loadable module support`
 7. `Executable file formats`
+8. `Memory management options`
