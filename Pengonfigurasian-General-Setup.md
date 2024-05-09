@@ -24,6 +24,9 @@
     - `Support initial ramdisk/ramfs compressed using XZ (NEW)`
     - `Support initial ramdisk/ramfs compressed using LZO (NEW)`
     - `Support initial ramdisk/ramfs compressed using LZ4 (NEW)`
+13. `Kexec and crash features`
+    - `Enable kexec system call`
+    - `kernel crash dumps`
 ### Diubah
 1. `Kernel compression mode (Gzip)`
 
@@ -47,4 +50,3 @@
 2. `Preserve cpio archive mtimes in initramfs (NEW)`
 3. `Compiler optimization level (Optimize for performance (-02))`
 4. `Profiling support`
-5. `Kexec and crash features`
