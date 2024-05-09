@@ -1,4 +1,5 @@
 ### Dinonaktifkan
+1. `Virtualization`
 
 ### Diubah
 
@@ -7,3 +8,5 @@
 2. `Mitigations for CPU vulnerabilities`
 3. `Bus options (PCI etc.)`
 4. `Binary Emulations`
+5. `General architecture—dependent options`
+6. `Enable loadable module support`
