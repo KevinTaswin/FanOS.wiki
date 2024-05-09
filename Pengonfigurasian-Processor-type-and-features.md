@@ -14,7 +14,7 @@
 2. `Maximum number of CPUs`
    - `12`
 
-### Tidak Diubah
+### Aktif Bawaan
 1. `Symmetric multi—processing support`
 2. `Enable MPS table`
 3. `Support for extended (non—PC) x86 platforms`
